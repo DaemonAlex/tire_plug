@@ -17,3 +17,9 @@ server_scripts {
 shared_scripts {
     '@ox_lib/init.lua'
 }
+
+dependencies {
+    'ox_lib',
+    'ox_target',
+    'ox_inventory',
+}
